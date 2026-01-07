@@ -1,0 +1,72 @@
+.header {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 shadow-lg sticky top-0 z-50;
+  height: 80px; /* Fixed height to prevent size changes */
+}
+
+.header-content {
+  @apply max-w-7xl mx-auto px-8 flex justify-between items-center;
+  height: 100%; /* Ensure content fills the fixed height */
+}
+
+.logo {
+  @apply no-underline text-white;
+}
+
+.logo h1 {
+  @apply m-0 text-2xl font-bold;
+}
+
+.nav {
+  @apply flex gap-8;
+}
+
+.nav-link {
+  @apply text-white/90 no-underline font-medium px-4 py-2 rounded transition-all duration-300;
+}
+
+.nav-link:hover {
+  @apply text-white bg-white/10;
+}
+
+.nav-link.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  background: white;
+  border-radius: 1px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .header {
+    height: 100px; /* Slightly taller on mobile for better touch targets */
+  }
+
+  .header-content {
+    padding: 0 1rem;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .logo h1 {
+    font-size: 1.5rem;
+  }
+
+  .nav {
+    gap: 1rem;
+  }
+
+  .nav-link {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}

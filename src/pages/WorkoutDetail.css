@@ -1,0 +1,326 @@
+.workout-detail {
+  @apply p-8 max-w-2xl mx-auto;
+}
+
+.workout-header {
+  @apply mb-8;
+}
+
+.back-btn {
+  @apply inline-block text-blue-600 no-underline font-medium mb-4 transition-colors duration-300;
+}
+
+.back-btn:hover {
+  @apply text-blue-700;
+}
+
+.workout-header h1 {
+  @apply text-3xl text-gray-800 mb-4;
+}
+
+.workout-progress {
+  @apply mb-4;
+}
+
+.progress-bar {
+  @apply w-full h-2 bg-gray-300 rounded-full overflow-hidden mb-2;
+}
+
+.progress-fill {
+  @apply h-full bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300;
+}
+
+.progress-text {
+  @apply text-sm text-gray-600;
+}
+
+.workout-content {
+  @apply bg-white rounded-xl shadow-lg p-8;
+}
+
+.exercise-display {
+  @apply text-center mb-8;
+}
+
+.exercise-header h2 {
+  @apply text-2xl text-gray-800 mb-2;
+}
+
+.exercise-meta {
+  @apply text-gray-600 text-sm;
+}
+
+.exercise-target {
+  @apply my-8;
+}
+
+.sets-reps {
+  @apply flex justify-center gap-8 mb-4;
+}
+
+.sets, .reps {
+  @apply text-xl font-bold text-gray-800;
+}
+
+.sets-tracker {
+  @apply space-y-4 mb-8;
+}
+
+.set-log {
+  @apply bg-gray-50 border-2 border-gray-200 rounded-lg p-4 transition-all duration-300;
+}
+
+.set-log.completed {
+  @apply bg-green-50 border-green-400;
+}
+
+.set-header {
+  @apply flex justify-between items-center mb-3;
+}
+
+.set-label {
+  @apply font-medium text-gray-800;
+}
+
+.completed-check {
+  @apply text-green-600 font-bold text-lg;
+}
+
+.set-inputs {
+  @apply flex gap-2 flex-wrap;
+}
+
+.set-input {
+  @apply px-3 py-2 border border-gray-300 rounded text-sm min-w-0 flex-1;
+}
+
+.reps-input {
+  @apply min-w-[80px];
+}
+
+.weight-input {
+  @apply min-w-[90px];
+}
+
+.notes-input {
+  @apply min-w-[120px] flex-1;
+}
+
+.complete-set-btn {
+  @apply px-4 py-2 bg-blue-600 text-white border-none rounded font-medium cursor-pointer hover:bg-blue-700 transition-colors duration-300;
+}
+
+.set-logged-data {
+  @apply text-gray-700 text-sm;
+}
+
+.workout-notes {
+  @apply mt-8;
+}
+
+.workout-notes h3 {
+  @apply text-gray-800 mb-4;
+}
+
+.notes-textarea {
+  @apply w-full p-3 border-2 border-gray-300 rounded-lg text-sm resize-y min-h-[80px] focus:outline-none focus:border-blue-600;
+}
+
+.rest-timer {
+  @apply bg-gradient-to-r from-yellow-50 to-yellow-100 border-2 border-yellow-400 rounded-xl p-6 text-center my-4;
+}
+
+.rest-icon {
+  @apply text-3xl mb-2;
+}
+
+.rest-text {
+  @apply text-xl font-bold text-yellow-800 mb-4;
+}
+
+.rest-progress {
+  @apply w-full h-2 bg-gray-100 rounded-full overflow-hidden;
+}
+
+.rest-fill {
+  @apply h-full bg-yellow-400 transition-all duration-1000;
+}
+
+.workout-navigation {
+  @apply flex justify-between items-center mb-8 py-4 border-t border-b border-gray-300;
+}
+
+.nav-btn {
+  @apply px-6 py-3 border-none rounded-lg font-medium cursor-pointer transition-all duration-300;
+}
+
+.nav-btn.prev {
+  @apply bg-gray-100 text-gray-800;
+}
+
+.nav-btn.prev:hover:not(:disabled) {
+  @apply bg-gray-200;
+}
+
+.nav-btn.next {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.nav-btn.next:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+.nav-btn:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.exercise-thumbnails {
+  @apply flex gap-2;
+}
+
+.thumbnail {
+  @apply w-10 h-10 border-2 border-gray-300 bg-white rounded-full flex items-center justify-center font-medium cursor-pointer transition-all duration-300;
+}
+
+.thumbnail:hover {
+  @apply border-blue-600;
+}
+
+.thumbnail.active {
+  @apply bg-blue-600 text-white border-blue-600;
+}
+
+.upcoming-exercises {
+  @apply mt-8;
+}
+
+.upcoming-exercises h3 {
+  @apply text-gray-800 mb-4 text-center;
+}
+
+.upcoming-list {
+  @apply flex flex-col gap-2;
+}
+
+.upcoming-item {
+  @apply flex items-center gap-4 p-3 bg-gray-100 rounded-lg;
+}
+
+.exercise-number {
+  @apply w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm;
+}
+
+.upcoming-item .exercise-name {
+  @apply flex-1 text-gray-800;
+}
+
+.upcoming-item .exercise-sets {
+  @apply text-gray-600 text-sm;
+}
+
+.completion-screen {
+  @apply text-center p-12 bg-white rounded-xl shadow-lg max-w-md mx-auto my-8;
+}
+
+.completion-icon {
+  @apply text-6xl mb-4;
+}
+
+.completion-screen h1 {
+  @apply text-gray-800 mb-2;
+}
+
+.completion-screen p {
+  @apply text-gray-600 mb-8;
+}
+
+.completion-stats {
+  @apply flex justify-center gap-8 mb-8;
+}
+
+.stat {
+  @apply text-center;
+}
+
+.stat-value {
+  @apply block text-3xl font-bold text-blue-600;
+}
+
+.stat-label {
+  @apply text-gray-600 text-sm;
+}
+
+.completion-actions {
+  @apply flex gap-4 justify-center;
+}
+
+.btn {
+  @apply px-6 py-3 border-none rounded-lg text-lg font-medium cursor-pointer transition-all duration-300 no-underline inline-block text-center;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 border-2 border-gray-300;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-200 border-gray-400;
+}
+
+.loading {
+  @apply text-center p-12 text-gray-600;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .workout-detail {
+    @apply p-4;
+  }
+
+  .workout-content {
+    @apply p-6;
+  }
+
+  .exercise-header h2 {
+    @apply text-xl;
+  }
+
+  .sets-reps {
+    @apply flex-col gap-2;
+  }
+
+  .sets-tracker {
+    @apply gap-2;
+  }
+
+  .set-btn {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .workout-navigation {
+    @apply flex-col gap-4;
+  }
+
+  .exercise-thumbnails {
+    @apply order-first;
+  }
+
+  .completion-stats {
+    @apply flex-col gap-4;
+  }
+
+  .completion-actions {
+    @apply flex-col;
+  }
+
+  .upcoming-item {
+    @apply flex-col items-start gap-2;
+  }
+}

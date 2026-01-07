@@ -1,0 +1,214 @@
+.progress {
+  @apply p-8 max-w-7xl mx-auto;
+}
+
+.progress-header {
+  @apply text-center mb-12;
+}
+
+.progress-header h1 {
+  @apply text-4xl text-gray-800 mb-2;
+}
+
+.progress-header p {
+  @apply text-lg text-gray-600;
+}
+
+.stats-overview {
+  @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-12;
+}
+
+.stat-card {
+  @apply bg-white p-6 rounded-xl shadow-lg text-center transition-transform duration-300 hover:-translate-y-1;
+}
+
+.stat-icon {
+  @apply text-3xl mb-2;
+}
+
+.stat-content h3 {
+  @apply text-2xl font-bold text-gray-800 mb-1;
+}
+
+.stat-content p {
+  @apply text-gray-600 text-sm;
+}
+
+.muscle-stats {
+  @apply bg-white p-8 rounded-xl shadow-lg mb-12;
+}
+
+.muscle-stats h2 {
+  @apply text-2xl text-gray-800 mb-6;
+}
+
+.muscle-bars {
+  @apply space-y-4;
+}
+
+.muscle-bar {
+  @apply mb-4;
+}
+
+.muscle-label {
+  @apply flex justify-between mb-2;
+}
+
+.muscle-name {
+  @apply font-medium text-gray-800 capitalize;
+}
+
+.muscle-count {
+  @apply text-gray-600;
+}
+
+.bar-container {
+  @apply w-full h-3 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.bar-fill {
+  @apply h-full bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-500;
+}
+
+.workout-history {
+  @apply mb-12;
+}
+
+.workout-history h2 {
+  @apply text-2xl text-gray-800 mb-6;
+}
+
+.empty-history {
+  @apply text-center p-16 bg-white rounded-xl shadow-lg;
+}
+
+.empty-icon {
+  @apply text-6xl mb-4;
+}
+
+.empty-history h3 {
+  @apply text-gray-600 mb-2;
+}
+
+.empty-history p {
+  @apply text-gray-500 mb-8;
+}
+
+.history-list {
+  @apply space-y-6;
+}
+
+.history-item {
+  @apply bg-white p-6 rounded-xl shadow-lg;
+}
+
+.history-header {
+  @apply flex justify-between items-start mb-4;
+}
+
+.history-header h3 {
+  @apply text-xl text-gray-800 m-0;
+}
+
+.history-meta {
+  @apply text-right text-sm text-gray-600;
+}
+
+.history-meta .date {
+  @apply block;
+}
+
+.history-meta .duration {
+  @apply block font-medium;
+}
+
+.history-stats {
+  @apply flex gap-6 mb-4 text-sm text-gray-600;
+}
+
+.history-notes {
+  @apply mb-4 p-3 bg-gray-50 rounded-lg;
+}
+
+.history-notes p {
+  @apply m-0 text-gray-700 italic;
+}
+
+.history-exercises {
+  @apply space-y-2;
+}
+
+.history-exercise {
+  @apply flex justify-between py-2 border-b border-gray-100;
+}
+
+.history-exercise:last-child {
+  @apply border-b-0;
+}
+
+.exercise-name {
+  @apply text-gray-800;
+}
+
+.exercise-details {
+  @apply text-gray-600 text-sm;
+}
+
+.more-exercises {
+  @apply text-center text-gray-600 italic py-2;
+}
+
+.btn {
+  @apply px-6 py-3 border-none rounded-lg text-lg font-medium cursor-pointer transition-all duration-300 no-underline inline-block text-center;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .progress {
+    @apply p-4;
+  }
+
+  .progress-header h1 {
+    @apply text-3xl;
+  }
+
+  .stats-overview {
+    @apply grid-cols-2 gap-4;
+  }
+
+  .stat-card {
+    @apply p-4;
+  }
+
+  .stat-content h3 {
+    @apply text-xl;
+  }
+
+  .muscle-stats {
+    @apply p-6;
+  }
+
+  .history-header {
+    @apply flex-col gap-2;
+  }
+
+  .history-meta {
+    @apply text-left;
+  }
+
+  .history-stats {
+    @apply flex-col gap-2;
+  }
+
+  .history-exercise {
+    @apply flex-col gap-1;
+  }
+}

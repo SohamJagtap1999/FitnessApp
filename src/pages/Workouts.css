@@ -1,0 +1,259 @@
+.workouts {
+  @apply p-8 max-w-7xl mx-auto;
+}
+
+.workouts-header {
+  @apply text-center mb-12;
+}
+
+.workouts-header h1 {
+  @apply text-4xl text-gray-800 mb-2;
+}
+
+.workouts-header p {
+  @apply text-lg text-gray-600 mb-8;
+}
+
+.create-btn {
+  @apply text-lg px-8 py-4;
+}
+
+.workout-form-overlay {
+  @apply fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-8;
+}
+
+.workout-form {
+  @apply bg-white rounded-xl p-8 max-w-md w-full max-h-[90vh] overflow-y-auto shadow-2xl;
+}
+
+.form-header {
+  @apply flex justify-between items-center mb-8;
+}
+
+.form-header h2 {
+  @apply m-0 text-gray-800;
+}
+
+.close-btn {
+  @apply bg-none border-none text-2xl cursor-pointer text-gray-600 p-0 w-8 h-8 flex items-center justify-center;
+}
+
+.form-group {
+  @apply mb-6;
+}
+
+.form-group label {
+  @apply block mb-2 font-medium text-gray-800;
+}
+
+.form-group input,
+.form-group textarea {
+  @apply w-full p-3 border-2 border-gray-300 rounded-lg text-lg transition-colors duration-300 focus:outline-none focus:border-blue-600;
+}
+
+.exercises-section h3 {
+  @apply text-gray-800 mb-4;
+}
+
+.add-exercise {
+  @apply grid grid-cols-6 gap-2 mb-4 items-center;
+}
+
+.add-exercise input {
+  @apply p-2 border border-gray-300 rounded text-sm;
+}
+
+.exercise-notes {
+  @apply mb-4;
+}
+
+.exercise-notes textarea {
+  @apply w-full p-2 border border-gray-300 rounded text-sm resize-y min-h-[60px];
+}
+
+.exercise-list {
+  @apply border border-gray-300 rounded-lg max-h-64 overflow-y-auto;
+}
+
+.exercise-item {
+  @apply flex justify-between items-center p-3 border-b border-gray-100 cursor-move;
+}
+
+.exercise-item.dragging {
+  @apply opacity-50;
+}
+
+.drag-handle {
+  @apply text-gray-400 cursor-move mr-2 select-none;
+}
+
+.exercise-info {
+  @apply flex-1;
+}
+
+.exercise-notes-display {
+  @apply block text-gray-500 text-xs italic mt-1;
+}
+
+.exercise-item:last-child {
+  @apply border-b-0;
+}
+
+.exercise-name {
+  @apply font-medium text-gray-800;
+}
+
+.exercise-details {
+  @apply text-gray-600 text-sm;
+}
+
+.remove-btn {
+  @apply bg-red-600 text-white border-none rounded-full w-6 h-6 flex items-center justify-center cursor-pointer text-xs;
+}
+
+.form-actions {
+  @apply flex gap-4 mt-8;
+}
+
+.workouts-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8;
+}
+
+.empty-state {
+  @apply col-span-full text-center p-16 bg-white rounded-xl shadow-lg;
+}
+
+.empty-state h3 {
+  @apply text-gray-600 mb-2;
+}
+
+.empty-state p {
+  @apply text-gray-500 mb-8;
+}
+
+.workout-card {
+  @apply bg-white rounded-xl shadow-lg p-6 transition-transform duration-300 hover:-translate-y-1;
+}
+
+.workout-header {
+  @apply flex justify-between items-start mb-4;
+}
+
+.workout-header h3 {
+  @apply m-0 text-gray-800 flex-1;
+}
+
+.workout-actions {
+  @apply flex gap-2;
+}
+
+.btn-icon {
+  @apply bg-none border-none text-xl cursor-pointer p-1 rounded transition-colors duration-300;
+}
+
+.btn-icon.duplicate:hover {
+  @apply bg-green-50;
+}
+
+.workout-description {
+  @apply text-gray-600 mb-4 italic;
+}
+
+.workout-stats {
+  @apply flex justify-between text-gray-500 text-sm mb-4;
+}
+
+.workout-exercises {
+  @apply mb-6;
+}
+
+.exercise-preview {
+  @apply flex justify-between py-2 border-b border-gray-100;
+}
+
+.exercise-preview:last-child {
+  @apply border-b-0;
+}
+
+.more-exercises {
+  @apply text-center text-gray-600 italic py-2;
+}
+
+.workout-card .workout-actions {
+  @apply flex gap-2;
+}
+
+.btn {
+  @apply px-6 py-3 border-none rounded-lg text-lg font-medium cursor-pointer transition-all duration-300 no-underline inline-block text-center;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 border-2 border-gray-300;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-200 border-gray-400;
+}
+
+.btn-success {
+  @apply bg-green-600 text-white;
+}
+
+.btn-success:hover {
+  @apply bg-green-700;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .workouts {
+    @apply p-4;
+  }
+
+  .workouts-header h1 {
+    @apply text-3xl;
+  }
+
+  .workout-form-overlay {
+    @apply p-4;
+  }
+
+  .workout-form {
+    @apply p-6;
+  }
+
+  .add-exercise {
+    @apply grid-cols-1 gap-2;
+  }
+
+  .exercise-item {
+    @apply flex-col items-start gap-2;
+  }
+
+  .workouts-grid {
+    @apply grid-cols-1;
+  }
+
+  .workout-header {
+    @apply flex-col gap-4;
+  }
+
+  .workout-stats {
+    @apply flex-col gap-1;
+  }
+
+  .workout-card .workout-actions {
+    @apply flex-col;
+  }
+
+  .form-actions {
+    @apply flex-col;
+  }
+}

@@ -1,0 +1,259 @@
+.home {
+  @apply p-8 max-w-7xl mx-auto;
+}
+
+/* Hero Section */
+.hero-section {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl shadow-xl p-8 mb-12 flex flex-col md:flex-row items-center justify-between gap-8;
+}
+
+.hero-content h1 {
+  @apply text-4xl md:text-5xl mb-4 font-bold;
+}
+
+.hero-content p {
+  @apply text-xl opacity-90 mb-6;
+}
+
+.hero-actions {
+  @apply flex gap-4 flex-wrap;
+}
+
+.cta-btn {
+  @apply px-8 py-4 rounded-lg text-lg font-semibold transition-all duration-300 no-underline;
+}
+
+.cta-btn.primary {
+  @apply bg-white text-blue-600 hover:bg-gray-100;
+}
+
+.cta-btn.secondary {
+  @apply bg-transparent border-2 border-white text-white hover:bg-white hover:text-blue-600;
+}
+
+.hero-stats {
+  @apply flex gap-6;
+}
+
+.hero-stat {
+  @apply text-center;
+}
+
+.stat-number {
+  @apply block text-3xl font-bold;
+}
+
+.stat-label {
+  @apply text-sm opacity-80;
+}
+
+/* Search Section */
+.search-section {
+  @apply mb-12;
+}
+
+.search-form {
+  @apply flex max-w-md mx-auto;
+}
+
+.search-input {
+  @apply flex-1 px-4 py-3 border-2 border-gray-300 rounded-l-lg text-lg focus:outline-none focus:border-blue-600;
+}
+
+.search-btn {
+  @apply px-6 py-3 bg-blue-600 text-white rounded-r-lg border-none cursor-pointer hover:bg-blue-700 transition-colors;
+}
+
+/* Muscle Groups */
+.muscle-groups-section {
+  @apply mb-12;
+}
+
+.muscle-groups-section h2 {
+  @apply mb-6 text-gray-800 text-2xl text-center;
+}
+
+.muscle-groups-grid {
+  @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4;
+}
+
+.muscle-group-card {
+  @apply bg-white p-6 rounded-xl shadow-lg text-center no-underline text-gray-800 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
+
+.muscle-icon {
+  @apply text-3xl mb-2 block;
+}
+
+.muscle-label {
+  @apply font-medium;
+}
+
+/* Featured Exercises */
+.featured-exercises-section {
+  @apply mb-12;
+}
+
+.featured-exercises-section h2 {
+  @apply mb-6 text-gray-800 text-2xl text-center;
+}
+
+.exercises-carousel {
+  @apply flex gap-6 overflow-x-auto pb-4;
+}
+
+.exercise-card {
+  @apply bg-white rounded-xl shadow-lg overflow-hidden no-underline text-gray-800 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl min-w-[250px];
+}
+
+.exercise-image {
+  @apply w-full h-48 object-cover;
+}
+
+.exercise-info {
+  @apply p-4;
+}
+
+.exercise-info h3 {
+  @apply text-lg font-semibold mb-1;
+}
+
+.exercise-target {
+  @apply text-sm text-gray-600 bg-gray-100 px-2 py-1 rounded;
+}
+
+.profile-section {
+  @apply mb-12;
+}
+
+.profile-card {
+  @apply bg-white p-8 rounded-xl shadow-lg;
+}
+
+.profile-card h2 {
+  @apply mb-6 text-gray-800 text-2xl;
+}
+
+.profile-info p {
+  @apply mb-2 text-lg;
+}
+
+.profile-form {
+  @apply flex flex-col gap-4;
+}
+
+.form-group {
+  @apply flex flex-col gap-2;
+}
+
+.form-group label {
+  @apply font-medium text-gray-700;
+}
+
+.form-group input,
+.form-group select {
+  @apply px-3 py-3 border-2 border-gray-300 rounded-lg text-lg transition-colors duration-300 focus:outline-none focus:border-blue-600;
+}
+
+.form-actions {
+  @apply flex gap-4 mt-4;
+}
+
+.quick-actions {
+  @apply mb-12;
+}
+
+.quick-actions h2 {
+  @apply mb-6 text-gray-800 text-2xl;
+}
+
+.action-buttons {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.action-btn {
+  @apply flex items-center gap-4 p-6 bg-white rounded-xl shadow-lg no-underline text-gray-800 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
+
+.action-icon {
+  @apply text-xl w-12 h-12 flex items-center justify-center bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg text-white;
+}
+
+.recent-activity {
+  @apply mb-12;
+}
+
+.recent-activity h2 {
+  @apply mb-6 text-gray-800 text-2xl;
+}
+
+.activity-list {
+  @apply flex flex-col gap-4;
+}
+
+.activity-item {
+  @apply bg-white p-6 rounded-xl shadow-lg flex items-center gap-4;
+}
+
+.activity-icon {
+  @apply text-xl w-12 h-12 flex items-center justify-center bg-gradient-to-r from-green-500 to-teal-500 rounded-lg text-white;
+}
+
+.activity-content p {
+  @apply m-0 font-medium text-gray-800;
+}
+
+.activity-content small {
+  @apply text-gray-600 text-sm;
+}
+
+.btn {
+  @apply px-6 py-3 border-none rounded-lg text-lg font-medium cursor-pointer transition-all duration-300 no-underline text-center inline-block;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 border-2 border-gray-300;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-200 border-gray-400;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .home {
+    @apply p-4;
+  }
+
+  .welcome-section {
+    @apply p-6;
+  }
+
+  .welcome-section h1 {
+    @apply text-3xl;
+  }
+
+  .stats-grid {
+    @apply grid-cols-1;
+  }
+
+  .action-buttons {
+    @apply grid-cols-1;
+  }
+
+  .activity-item {
+    @apply flex-col text-center gap-2;
+  }
+
+  .form-actions {
+    @apply flex-col;
+  }
+}

@@ -1,0 +1,194 @@
+.exercise-detail {
+  @apply p-8 max-w-7xl mx-auto;
+}
+
+.exercise-header {
+  @apply mb-12;
+}
+
+.back-btn {
+  @apply inline-block text-blue-600 no-underline font-medium mb-4 transition-colors duration-300;
+}
+
+.back-btn:hover {
+  @apply text-blue-700;
+}
+
+.exercise-header h1 {
+  @apply text-4xl text-gray-800 mb-4;
+}
+
+.exercise-meta {
+  @apply flex flex-wrap gap-8;
+}
+
+.meta-item {
+  @apply text-gray-600 text-lg;
+}
+
+.exercise-content {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12;
+}
+
+.exercise-media {
+  @apply flex justify-center;
+}
+
+.exercise-gif {
+  @apply w-full max-w-md rounded-xl overflow-hidden shadow-xl;
+}
+
+.exercise-gif img {
+  @apply w-full h-auto block;
+}
+
+.exercise-info h2 {
+  @apply text-gray-800 mb-6 text-2xl;
+}
+
+.instruction-list {
+  @apply pl-6;
+}
+
+.instruction-list li {
+  @apply mb-4 leading-relaxed text-gray-700;
+}
+
+.exercise-tips {
+  @apply mt-8 p-6 bg-gray-50 rounded-lg;
+}
+
+.exercise-tips h3 {
+  @apply text-gray-800 mb-4;
+}
+
+.exercise-tips ul {
+  @apply pl-6;
+}
+
+.exercise-tips li {
+  @apply mb-2 text-gray-600;
+}
+
+.exercise-actions {
+  @apply mt-8 flex flex-col gap-4;
+}
+
+.action-btn {
+  @apply px-6 py-3 rounded-lg font-medium transition-all duration-300 cursor-pointer border-none text-center;
+}
+
+.action-btn.primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white hover:-translate-y-0.5 shadow-lg;
+}
+
+.action-btn.favorited {
+  @apply bg-red-100 text-red-700 hover:bg-red-200;
+}
+
+.action-btn:not(.favorited) {
+  @apply bg-gray-100 text-gray-700 hover:bg-gray-200;
+}
+
+.similar-exercises {
+  @apply mt-12;
+}
+
+.similar-exercises h2 {
+  @apply text-gray-800 mb-8 text-center text-2xl;
+}
+
+.similar-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+.similar-card {
+  @apply bg-white rounded-xl shadow-lg overflow-hidden no-underline text-inherit transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
+
+.similar-image {
+  @apply h-32 overflow-hidden;
+}
+
+.similar-image img {
+  @apply w-full h-full object-cover transition-transform duration-300;
+}
+
+.similar-card:hover .similar-image img {
+  @apply scale-105;
+}
+
+.similar-info {
+  @apply p-4;
+}
+
+.similar-info h4 {
+  @apply m-0 mb-2 text-gray-800 text-lg;
+}
+
+.similar-info p {
+  @apply m-0 text-gray-600 text-sm capitalize;
+}
+
+.loading {
+  @apply flex flex-col items-center justify-center min-h-96;
+}
+
+.spinner {
+  @apply w-12 h-12 border-4 border-gray-200 border-t-blue-600 rounded-full animate-spin mb-4;
+}
+
+.error {
+  @apply text-center p-12 bg-white rounded-xl shadow-lg;
+}
+
+.error h2 {
+  @apply text-red-600 mb-4;
+}
+
+.error p {
+  @apply text-gray-600 mb-8;
+}
+
+.btn {
+  @apply px-6 py-3 border-none rounded-lg text-lg font-medium cursor-pointer transition-all duration-300 no-underline inline-block text-center;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white;
+}
+
+.btn-primary:hover {
+  @apply -translate-y-0.5 shadow-xl;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .exercise-detail {
+    @apply p-4;
+  }
+
+  .exercise-header h1 {
+    @apply text-3xl;
+  }
+
+  .exercise-meta {
+    @apply flex-col gap-2;
+  }
+
+  .exercise-content {
+    @apply grid-cols-1 gap-8;
+  }
+
+  .exercise-gif {
+    @apply max-w-full;
+  }
+
+  .similar-grid {
+    @apply grid-cols-1;
+  }
+
+  .exercise-tips {
+    @apply p-4;
+  }
+}
